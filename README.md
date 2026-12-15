@@ -13,6 +13,7 @@ Support: **support@neotec.ai**
 | Area | What you get |
 |---|---|
 | **Availability** | Overlap-safe engine (`neotec_rental.api.get_availability`, `check_unit`). Double-booking is blocked in server validation, not only in the UI. Optional turnaround buffer between hires. An overdue unit that has not come back blocks every later booking until it returns. |
+| **Process map** | `/app/rental-process-map`: a swim-lane flow chart of the hire cycle (Customer, Hire Desk, Yard, Workshop, Accounts). Each step links to its documents, shows live counts of waiting work, and explains the rule the system enforces there. |
 | **Board** | `/app/rental-board`: units by category against a day grid. Drag across empty days to reserve with a live price quote. Drag a reserved bar to move it. Workshop holds show as hatched bars. KSA weekend (Fri/Sat) is shaded. |
 | **Pricing** | `Rental Rate Card` with daily, weekly and monthly tiers, minimum hire, item or item-group rows, customer-specific cards and per-contract overrides. One resolver (`engine/pricing.py` and `engine/pricing_core.py`) prices the board, the contract and the invoice, so the three can never disagree. Tiers are capped, so a longer hire never costs less than a shorter one. |
 | **Contracts** | Submittable `Rental Contract` with hired-unit lines, site address and contact, deposit, terms, billing frequency (End of Hire, Upfront, Weekly, Monthly). Live edits after submit: add a unit, extend or shorten, move a reserved line, cancel a reserved line. Each edit is re-checked and re-priced. |

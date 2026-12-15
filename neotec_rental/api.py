@@ -255,3 +255,27 @@ def record_meter(rental_unit: str, meter_reading: float, fuel_level: float | Non
 	if latitude is not None and longitude is not None:
 		doc.add_comment("Info", _("Telematics position {0}, {1}").format(latitude, longitude))
 	return values
+
+
+# ---------------------------------------------------------------------- process map
+@frappe.whitelist()
+def get_process_counts():
+	"""Work waiting at each step of the Rental Process Map. A count is None when the user cannot read it."""
+	def count(doctype, filters):
+		if not frappe.has_permission(doctype, "read"):
+			return None
+		return frappe.db.count(doctype, filters)
+
+	return {
+		"units_available": count("Rental Unit", {"status": "Available"}),
+		"units_repair": count("Rental Unit", {"status": "Under Repair"}),
+		"contracts_draft": count("Rental Contract", {"docstatus": 0}),
+		"contracts_reserved": count("Rental Contract", {"docstatus": 1, "status": "Reserved"}),
+		"contracts_active": count("Rental Contract", {"docstatus": 1, "status": ["in", ["Active", "Partially Returned"]]}),
+		"contracts_overdue": count("Rental Contract", {"docstatus": 1, "status": "Overdue"}),
+		"deliveries_open": count("Rental Movement", {"docstatus": 0, "movement_type": "Delivery"}),
+		"pickups_open": count("Rental Movement", {"docstatus": 0, "movement_type": "Pickup"}),
+		"service_open": count("Rental Service Order", {"status": ["in", ["Open", "In Progress"]]}),
+		"invoices_draft": count("Sales Invoice", {"docstatus": 0, "rental_contract": ["is", "set"]}),
+		"deposits_to_refund": count("Rental Contract", {"docstatus": 1, "status": "Completed", "deposit_status": "Received"}),
+	}

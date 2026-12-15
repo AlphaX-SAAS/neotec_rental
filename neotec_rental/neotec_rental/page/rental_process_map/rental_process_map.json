@@ -1,0 +1,24 @@
+{
+ "creation": "2026-12-15 11:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "organization",
+ "idx": 0,
+ "modified": "2026-12-15 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "rental-process-map",
+ "owner": "Administrator",
+ "page_name": "rental-process-map",
+ "roles": [
+  {"role": "Rental Manager"},
+  {"role": "Rental Hire Desk"},
+  {"role": "Rental Yard"},
+  {"role": "Rental Workshop"},
+  {"role": "Rental Accounts"},
+  {"role": "System Manager"}
+ ],
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "Rental Process Map"
+}

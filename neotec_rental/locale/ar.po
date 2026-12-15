@@ -559,3 +559,78 @@ msgstr "فترة التجهيز (ساعات)"
 msgid "Rebuild Utilization Snapshot"
 msgstr "إعادة بناء لقطة الاستغلال"
 
+msgid "Rental Process Map"
+msgstr "خريطة عملية التأجير"
+
+msgid "Equipment Hire Process"
+msgstr "عملية تأجير المعدات"
+
+msgid "Process Map (start here)"
+msgstr "خريطة العملية (ابدأ هنا)"
+
+msgid "Your lane"
+msgstr "مسارك"
+
+msgid "Hire Desk"
+msgstr "مكتب التأجير"
+
+msgid "Yard and Logistics"
+msgstr "الساحة والخدمات اللوجستية"
+
+msgid "Accounts"
+msgstr "الحسابات"
+
+msgid "Enquiry and Availability Check"
+msgstr "الاستفسار وفحص التوفر"
+
+msgid "Quote the Hire"
+msgstr "تسعير الإيجار"
+
+msgid "Submit Contract and Collect Deposit"
+msgstr "اعتماد العقد وتحصيل التأمين"
+
+msgid "Prepare and Dispatch"
+msgstr "التجهيز والإرسال"
+
+msgid "Equipment On Hire at Site"
+msgstr "المعدة مؤجرة في الموقع"
+
+msgid "Pickup and Return Inspection"
+msgstr "الاستلام وفحص الإرجاع"
+
+msgid "Workshop Service Order"
+msgstr "أمر صيانة الورشة"
+
+msgid "Repair and Sign-off"
+msgstr "الإصلاح والاعتماد"
+
+msgid "Invoice Hire and Damage"
+msgstr "فوترة الإيجار والأضرار"
+
+msgid "Refund Deposit and Close"
+msgstr "استرداد التأمين والإغلاق"
+
+msgid "Hire closed"
+msgstr "تم إغلاق الإيجار"
+
+msgid "Customer needs equipment"
+msgstr "العميل يحتاج معدة"
+
+msgid "What each stage produces"
+msgstr "مخرجات كل مرحلة"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "No"
+msgstr "لا"
+
+msgid "free now"
+msgstr "متاحة الآن"
+
+msgid "overdue"
+msgstr "متأخر"
+
+msgid "in workshop"
+msgstr "في الورشة"
+

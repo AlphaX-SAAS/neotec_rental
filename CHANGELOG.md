@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 - 2026-12-15
+- New **Rental Process Map** page (`/app/rental-process-map`): swim-lane flow chart of the whole hire cycle across Customer, Hire Desk, Yard and Logistics, Workshop and Accounts
+  - Every step opens the real documents (pre-filtered list, or + to create one)
+  - Live counts of work waiting at each step (`neotec_rental.api.get_process_counts`), respecting read permission
+  - Decision points with Yes/No paths, rule tooltips (RR-01 to RR-10) and a "what each stage produces" strip
+  - The current user's lane is highlighted
+- Workspace: Process Map is now the start-here shortcut, with a five-step hire pathway
+
 ## 1.0.0 - 2026-12-15
 First release.
 

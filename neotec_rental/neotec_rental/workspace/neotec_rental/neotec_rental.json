@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\": \"nr000\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Neotec Rental</b></span>\", \"col\": 12}}, {\"id\": \"nr001\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units Available\", \"col\": 3}}, {\"id\": \"nr002\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units On Hire\", \"col\": 3}}, {\"id\": \"nr003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units In Workshop\", \"col\": 3}}, {\"id\": \"nr004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Overdue Contracts\", \"col\": 3}}, {\"id\": \"nr005\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr006\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Availability Board\", \"col\": 4}}, {\"id\": \"nr007\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Contract\", \"col\": 4}}, {\"id\": \"nr008\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Movement\", \"col\": 4}}, {\"id\": \"nr009\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Unit\", \"col\": 4}}, {\"id\": \"nr010\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Service Order\", \"col\": 4}}, {\"id\": \"nr011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Utilization\", \"col\": 4}}, {\"id\": \"nr012\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr013\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Modules</b></span>\", \"col\": 12}}, {\"id\": \"nr014\", \"type\": \"card\", \"data\": {\"card_name\": \"Hire Desk\", \"col\": 4}}, {\"id\": \"nr015\", \"type\": \"card\", \"data\": {\"card_name\": \"Yard and Logistics\", \"col\": 4}}, {\"id\": \"nr016\", \"type\": \"card\", \"data\": {\"card_name\": \"Workshop\", \"col\": 4}}, {\"id\": \"nr017\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"nr018\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "content": "[{\"id\": \"nr000\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Neotec Rental</b></span>\", \"col\": 12}}, {\"id\": \"nr001\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Process Map (start here)\", \"col\": 4}}, {\"id\": \"nr002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Availability Board\", \"col\": 4}}, {\"id\": \"nr003\", \"type\": \"paragraph\", \"data\": {\"text\": \"<b>New here?</b> Open the <b>Process Map</b>: a clickable flow chart of the whole hire cycle. Each step opens the real documents (list, or + for new), shows how much work is waiting there, and explains the rule the system enforces.\", \"col\": 12}}, {\"id\": \"nr004\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr005\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units Available\", \"col\": 3}}, {\"id\": \"nr006\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units On Hire\", \"col\": 3}}, {\"id\": \"nr007\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units In Workshop\", \"col\": 3}}, {\"id\": \"nr008\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Overdue Contracts\", \"col\": 3}}, {\"id\": \"nr009\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr010\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Contract\", \"col\": 4}}, {\"id\": \"nr011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Movement\", \"col\": 4}}, {\"id\": \"nr012\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Unit\", \"col\": 4}}, {\"id\": \"nr013\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Service Order\", \"col\": 4}}, {\"id\": \"nr014\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Utilization\", \"col\": 4}}, {\"id\": \"nr015\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr016\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Hire pathway</b></span>\", \"col\": 12}}, {\"id\": \"nr017\", \"type\": \"paragraph\", \"data\": {\"text\": \"<b>1. Book:</b> check the Availability Board, then quote and submit a Rental Contract. <b>Requires:</b> a rate card row for the item or its category, and free dates. Double-booking is blocked.\", \"col\": 12}}, {\"id\": \"nr018\", \"type\": \"paragraph\", \"data\": {\"text\": \"<b>2. Dispatch:</b> Contract, then Movement, then Delivery. Record meter, fuel, accessories and the customer's signature. <b>Requires:</b> the unit is Available.\", \"col\": 12}}, {\"id\": \"nr019\", \"type\": \"paragraph\", \"data\": {\"text\": \"<b>3. On hire:</b> extend, add a unit, exchange or move site from the contract. Each change is re-checked and re-priced.\", \"col\": 12}}, {\"id\": \"nr020\", \"type\": \"paragraph\", \"data\": {\"text\": \"<b>4. Return:</b> Movement, then Pickup. A Damaged or Not Working return opens a Service Order, and the unit stays out of the pool until the workshop signs it off.\", \"col\": 12}}, {\"id\": \"nr021\", \"type\": \"paragraph\", \"data\": {\"text\": \"<b>5. Bill and close:</b> Create, then Hire Invoice (cumulative, with damage lines). Refund the deposit. The contract shows Completed once every unit is back.\", \"col\": 12}}, {\"id\": \"nr022\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr023\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Modules</b></span>\", \"col\": 12}}, {\"id\": \"nr024\", \"type\": \"card\", \"data\": {\"card_name\": \"Hire Desk\", \"col\": 4}}, {\"id\": \"nr025\", \"type\": \"card\", \"data\": {\"card_name\": \"Yard and Logistics\", \"col\": 4}}, {\"id\": \"nr026\", \"type\": \"card\", \"data\": {\"card_name\": \"Workshop\", \"col\": 4}}, {\"id\": \"nr027\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"nr028\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
  "creation": "2026-12-15 08:00:00.000000",
  "custom_blocks": [],
  "docstatus": 0,
@@ -17,9 +17,20 @@
    "hidden": 0,
    "is_query_report": 0,
    "label": "Hire Desk",
-   "link_count": 3,
+   "link_count": 4,
    "onboard": 0,
    "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Process Map",
+   "link_count": 0,
+   "link_to": "rental-process-map",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
   },
   {
    "dependencies": "",
@@ -219,7 +230,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-15 08:00:00.000000",
+ "modified": "2026-12-15 11:00:00.000000",
  "modified_by": "Administrator",
  "module": "Neotec Rental",
  "name": "Neotec Rental",
@@ -267,6 +278,13 @@
  ],
  "sequence_id": 30.0,
  "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "",
+   "label": "Process Map (start here)",
+   "link_to": "rental-process-map",
+   "type": "Page"
+  },
   {
    "color": "Blue",
    "doc_view": "",
