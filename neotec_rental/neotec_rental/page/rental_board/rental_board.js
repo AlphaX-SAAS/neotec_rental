@@ -1,7 +1,46 @@
 // Copyright (c) 2026, Neotec Integrated Solutions and contributors
 // Neotec Rental - availability board. Every read and write goes through neotec_rental.api.
 
+
+// Styles ship with the page so it renders even before a site asset build.
+const NRBOARD_CSS_CSS = `/* Neotec Rental - availability board */
+.nr-board-wrap { padding: 8px 0; }
+.nr-legend { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: 12px; margin-bottom: 10px; }
+.nr-sw { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-inline-end: 5px; vertical-align: middle; }
+.nr-board { overflow: auto; max-height: calc(100vh - 260px); border: 1px solid var(--border-color); border-radius: 8px; background: var(--card-bg, var(--bg-color)); user-select: none; }
+.nr-head, .nr-row, .nr-group { display: flex; min-width: max-content; }
+.nr-head { position: sticky; top: 0; z-index: 4; background: var(--subtle-fg, var(--bg-color)); border-bottom: 1px solid var(--border-color); }
+.nr-label { position: sticky; inset-inline-start: 0; z-index: 3; width: 210px; min-width: 210px; padding: 6px 10px; background: inherit; border-inline-end: 1px solid var(--border-color); }
+.nr-row .nr-label { background: var(--card-bg, var(--bg-color)); }
+.nr-head .nr-label { background: var(--subtle-fg, var(--bg-color)); }
+.nr-days { display: flex; }
+.nr-day { text-align: center; font-size: 11px; line-height: 1.25; padding: 4px 0; border-inline-end: 1px solid var(--border-color); }
+.nr-group { background: var(--subtle-accent, var(--control-bg)); font-weight: 600; font-size: 12px; }
+.nr-group .nr-label { background: var(--subtle-accent, var(--control-bg)); padding: 4px 10px; }
+.nr-row { border-bottom: 1px solid var(--border-color); min-height: 46px; }
+.nr-row:hover .nr-label { background: var(--highlight-color, var(--control-bg)); }
+.nr-track { position: relative; display: flex; cursor: crosshair; }
+.nr-cell { border-inline-end: 1px solid var(--border-color); height: 100%; min-height: 45px; }
+.nr-weekend { background: rgba(127, 127, 127, 0.07); }
+.nr-today { background: rgba(14, 116, 144, 0.12); }
+.nr-dot { padding: 0 !important; width: 8px; height: 8px; display: inline-block; border-radius: 50%; margin-inline-end: 4px; }
+.nr-bar { position: absolute; top: 9px; height: 27px; border-radius: 6px; font-size: 11px; line-height: 27px; padding: 0 7px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.15); z-index: 2; }
+.nr-bar.nr-dragging { opacity: .8; outline: 2px dashed #0b3954; cursor: grabbing; }
+.nr-reserved, .nr-sw.nr-reserved { background: #2563eb; }
+.nr-onhire, .nr-sw.nr-onhire { background: #ea8a0c; }
+.nr-overdue, .nr-sw.nr-overdue { background: #dc2626; }
+.nr-returned, .nr-sw.nr-returned { background: #16a34a; opacity: .55; }
+.nr-repair, .nr-sw.nr-repair { background: repeating-linear-gradient(45deg, #6b7280, #6b7280 6px, #9ca3af 6px, #9ca3af 12px); }
+.nr-bar[data-status="Reserved"] { cursor: grab; }
+.nr-select { display: none; position: absolute; top: 4px; bottom: 4px; background: rgba(37, 99, 235, 0.18); border: 2px dashed #2563eb; border-radius: 6px; pointer-events: none; z-index: 1; }
+.nr-empty { padding: 30px; text-align: center; }
+.nr-quote { margin-top: 6px; padding: 10px 12px; border-radius: 8px; background: var(--subtle-accent, var(--control-bg)); }`;
+function nrboard_css_styles() {
+	if (!document.getElementById("nrboard-css")) $("<style>").attr("id", "nrboard-css").text(NRBOARD_CSS_CSS).appendTo("head");
+}
+
 frappe.pages["rental-board"].on_page_load = function (wrapper) {
+	nrboard_css_styles();
 	const page = frappe.ui.make_app_page({ parent: wrapper, title: __("Rental Availability Board"), single_column: true });
 	wrapper.rental_board = new NeotecRentalBoard(page, wrapper);
 };

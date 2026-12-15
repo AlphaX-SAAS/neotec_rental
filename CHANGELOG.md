@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2026-12-15
+- Fix: Process Map and Availability Board rendered unstyled on sites whose asset bundle had not been rebuilt. Each page now carries its own styles, and the global CSS include is removed.
+- Process Map redraws its connectors whenever the page is shown, and lane icons now use icons that exist in the standard set.
+
 ## 1.1.0 - 2026-12-15
 - New **Rental Process Map** page (`/app/rental-process-map`): swim-lane flow chart of the whole hire cycle across Customer, Hire Desk, Yard and Logistics, Workshop and Accounts
   - Every step opens the real documents (pre-filtered list, or + to create one)

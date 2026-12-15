@@ -18,7 +18,7 @@ add_to_apps_screen = [
 	}
 ]
 
-app_include_css = ["/assets/neotec_rental/css/neotec_rental.css"]
+# Page styles are injected by each page script, so no global asset bundle is required.
 
 # ------------------------------------------------------------------ install / migrate
 after_install = "neotec_rental.install.after_install"

@@ -4,13 +4,69 @@
 // document, shows a live count of work waiting at that step, and explains the system rule
 // that guards it. The lane for the current user's role is highlighted.
 
+
+// Styles ship with the page so it renders even before a site asset build.
+const NRPM_CSS_CSS = `/* Neotec Rental - process map */
+.nrpm-wrap { padding: 6px 2px 36px; }
+.nrpm-header { text-align: center; margin: 4px 0 16px; position: relative; }
+.nrpm-title { font-size: 22px; font-weight: 800; color: #0b3954; }
+.nrpm-sub { font-size: 13px; color: var(--text-muted); }
+.nrpm-brand { position: absolute; inset-inline-end: 8px; top: 4px; font-weight: 700; font-size: 12px; color: #0e7490; letter-spacing: .04em; }
+.nrpm-scroll { overflow-x: auto; padding-bottom: 6px; }
+.nrpm-cols, .nrpm-grid { display: grid; grid-template-columns: repeat(5, minmax(200px, 1fr)); column-gap: 12px; min-width: 1080px; }
+.nrpm-head { position: sticky; top: 0; z-index: 4; padding: 10px 6px; border-radius: 10px 10px 0 0; border-bottom: 3px solid; font-weight: 700; font-size: 13px; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.nrpm-head-icon svg { width: 20px; height: 20px; }
+.nrpm-you { font-size: 10px; font-weight: 700; background: #0b3954; color: #fff; border-radius: 999px; padding: 1px 8px; }
+.nrpm-mine-bg { box-shadow: inset 0 0 0 2px #0b3954; }
+.nrpm-grid { position: relative; row-gap: 28px; padding: 24px 0 16px; }
+.nrpm-lane-bg { border-radius: 0 0 10px 10px; }
+.nrpm-node { position: relative; z-index: 2; justify-self: center; align-self: center; width: 90%; }
+.nrpm-step { border: 1.5px solid; border-radius: 12px; padding: 8px 10px 9px; box-shadow: 0 1px 4px rgba(15,23,42,.10); text-align: center; }
+.nrpm-step-head { display: flex; align-items: center; justify-content: center; gap: 6px; }
+.nrpm-num { color: #fff; border-radius: 50%; min-width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; }
+.nrpm-step-title { font-weight: 700; font-size: 12.5px; line-height: 1.3; }
+.nrpm-step-desc { font-size: 11px; margin: 4px 0 5px; opacity: .92; }
+.nrpm-note { border: 1.5px dashed; border-radius: 10px; padding: 7px 10px; font-size: 11.5px; font-weight: 700; text-align: center; width: 82%; background: #fff; }
+.nrpm-links { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin-top: 5px; }
+.nrpm-chip { display: inline-flex; border: 1px solid rgba(15,23,42,.18); border-radius: 999px; overflow: hidden; font-size: 11px; background: #fff; }
+.nrpm-chip a { padding: 2px 8px; text-decoration: none; font-weight: 600; color: #0f172a; }
+.nrpm-chip a.nrpm-new { border-inline-start: 1px solid rgba(15,23,42,.18); font-weight: 800; }
+.nrpm-chip a:hover { background: rgba(15,23,42,.06); text-decoration: none; }
+.nrpm-count { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: #0b3954; color: #fff; }
+.nrpm-count-alert { background: #dc2626; }
+.nrpm-count-zero { background: #cbd5e1; color: #334155; }
+.nrpm-term { width: 150px; border-radius: 999px; padding: 8px 6px; color: #fff; text-align: center; font-weight: 700; font-size: 12px; box-shadow: 0 1px 4px rgba(15,23,42,.18); }
+.nrpm-start { background: #0e7490; }
+.nrpm-end { background: #0b3954; }
+.nrpm-dwrap { display: flex; justify-content: center; width: auto; }
+.nrpm-diamond { width: 96px; height: 96px; border: 1.5px solid; transform: rotate(45deg); border-radius: 12px; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(15,23,42,.10); }
+.nrpm-diamond span { transform: rotate(-45deg); font-size: 11px; font-weight: 800; text-align: center; line-height: 1.25; }
+.nrpm-svg { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: visible; }
+.nrpm-lbl { font-size: 10.5px; font-weight: 800; fill: #1e293b; paint-order: stroke; stroke: #fff; stroke-width: 3.5px; }
+.nrpm-out-head { font-weight: 800; font-size: 13px; color: #0b3954; margin: 18px 2px 8px; }
+.nrpm-outs { row-gap: 10px; }
+.nrpm-out { border: 1.5px solid; border-radius: 10px; padding: 9px 10px; }
+.nrpm-out-title { display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 12.5px; margin-bottom: 4px; }
+.nrpm-out-item { display: block; font-size: 11px; text-decoration: none; }
+.nrpm-out-item:hover { text-decoration: underline; }
+.nrpm-foot { font-size: 11px; color: var(--text-muted); margin-top: 10px; }
+.nrpm-rule { border-bottom: 1px dotted currentColor; cursor: help; position: relative; font-weight: 700; white-space: nowrap; outline: none; }
+.nrpm-tip { display: none; position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); width: 240px; background: #0f172a; color: #fff; font-size: 11px; font-weight: 400; line-height: 1.45; padding: 8px 10px; border-radius: 8px; box-shadow: 0 6px 16px rgba(0,0,0,.25); z-index: 50; white-space: normal; text-align: start; pointer-events: none; }
+.nrpm-rule:hover .nrpm-tip, .nrpm-rule:focus .nrpm-tip { display: block; }`;
+function nrpm_css_styles() {
+	if (!document.getElementById("nrpm-css")) $("<style>").attr("id", "nrpm-css").text(NRPM_CSS_CSS).appendTo("head");
+}
+
 frappe.pages["rental-process-map"].on_page_load = function (wrapper) {
+	nrpm_css_styles();
 	const page = frappe.ui.make_app_page({ parent: wrapper, title: __("Rental Process Map"), single_column: true });
 	wrapper.nr_map = new NeotecRentalProcessMap(page);
 };
 
 frappe.pages["rental-process-map"].on_page_show = function (wrapper) {
-	wrapper.nr_map && wrapper.nr_map.load_counts();
+	if (!wrapper.nr_map) return;
+	wrapper.nr_map.load_counts();
+	setTimeout(() => wrapper.nr_map.draw_edges(), 60);
 };
 
 const NRPM_RULES = {
@@ -27,9 +83,9 @@ const NRPM_RULES = {
 };
 
 const NRPM_LANES = [
-	{ key: 1, icon: "user", label: "Customer", roles: [], tint: "#e0f2fe", soft: "#f0f9ff", edge: "#0369a1", ink: "#0c4a6e" },
+	{ key: 1, icon: "users", label: "Customer", roles: [], tint: "#e0f2fe", soft: "#f0f9ff", edge: "#0369a1", ink: "#0c4a6e" },
 	{ key: 2, icon: "calendar", label: "Hire Desk", roles: ["Rental Hire Desk"], tint: "#dbeafe", soft: "#eff6ff", edge: "#1d4ed8", ink: "#1e3a8a" },
-	{ key: 3, icon: "truck", label: "Yard and Logistics", roles: ["Rental Yard"], tint: "#ffedd5", soft: "#fff7ed", edge: "#c2410c", ink: "#7c2d12" },
+	{ key: 3, icon: "stock", label: "Yard and Logistics", roles: ["Rental Yard"], tint: "#ffedd5", soft: "#fff7ed", edge: "#c2410c", ink: "#7c2d12" },
 	{ key: 4, icon: "tool", label: "Workshop", roles: ["Rental Workshop"], tint: "#f3e8ff", soft: "#faf5ff", edge: "#7e22ce", ink: "#581c87" },
 	{ key: 5, icon: "accounting", label: "Accounts", roles: ["Rental Accounts"], tint: "#dcfce7", soft: "#f0fdf4", edge: "#15803d", ink: "#14532d" },
 ];
