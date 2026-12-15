@@ -1,0 +1,561 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: neotec_rental 1.0.0\n"
+"Report-Msgid-Bugs-To: support@neotec.ai\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Neotec Rental"
+msgstr "نيوتك للتأجير"
+
+msgid "Rental Contract"
+msgstr "عقد تأجير"
+
+msgid "Rental Contract Item"
+msgstr "بند عقد التأجير"
+
+msgid "Rental Unit"
+msgstr "وحدة تأجير"
+
+msgid "Rental Movement"
+msgstr "حركة تأجير"
+
+msgid "Rental Movement Item"
+msgstr "بند حركة التأجير"
+
+msgid "Rental Rate Card"
+msgstr "بطاقة أسعار التأجير"
+
+msgid "Rental Rate Card Item"
+msgstr "بند بطاقة الأسعار"
+
+msgid "Rental Service Order"
+msgstr "أمر صيانة"
+
+msgid "Rental Settings"
+msgstr "إعدادات التأجير"
+
+msgid "Rental Damage Line"
+msgstr "بند ضرر"
+
+msgid "Rental Utilization Snapshot"
+msgstr "لقطة الاستغلال"
+
+msgid "Rental Availability Board"
+msgstr "لوحة توفر المعدات"
+
+msgid "Availability Board"
+msgstr "لوحة التوفر"
+
+msgid "Rental Manager"
+msgstr "مدير التأجير"
+
+msgid "Rental Hire Desk"
+msgstr "مكتب التأجير"
+
+msgid "Rental Yard"
+msgstr "ساحة المعدات"
+
+msgid "Rental Workshop"
+msgstr "ورشة الصيانة"
+
+msgid "Rental Accounts"
+msgstr "حسابات التأجير"
+
+msgid "Available"
+msgstr "متاحة"
+
+msgid "On Hire"
+msgstr "مؤجرة"
+
+msgid "Under Repair"
+msgstr "تحت الصيانة"
+
+msgid "Off Fleet"
+msgstr "خارج الأسطول"
+
+msgid "Reserved"
+msgstr "محجوزة"
+
+msgid "Returned"
+msgstr "مرتجعة"
+
+msgid "Draft"
+msgstr "مسودة"
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Partially Returned"
+msgstr "مرتجع جزئياً"
+
+msgid "Overdue"
+msgstr "متأخر"
+
+msgid "Completed"
+msgstr "مكتمل"
+
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgid "Delivery"
+msgstr "تسليم"
+
+msgid "Pickup"
+msgstr "استلام"
+
+msgid "Exchange"
+msgstr "استبدال"
+
+msgid "Site Transfer"
+msgstr "نقل بين المواقع"
+
+msgid "Depot Transfer"
+msgstr "نقل بين المستودعات"
+
+msgid "Planned"
+msgstr "مخطط"
+
+msgid "Open"
+msgstr "مفتوح"
+
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+msgid "Hire Start"
+msgstr "بداية الإيجار"
+
+msgid "Hire End"
+msgstr "نهاية الإيجار"
+
+msgid "Default Hire Start"
+msgstr "بداية الإيجار الافتراضية"
+
+msgid "Default Hire End"
+msgstr "نهاية الإيجار الافتراضية"
+
+msgid "Daily Rate"
+msgstr "السعر اليومي"
+
+msgid "Weekly Rate"
+msgstr "السعر الأسبوعي"
+
+msgid "Monthly Rate"
+msgstr "السعر الشهري"
+
+msgid "Min Hire Days"
+msgstr "الحد الأدنى لأيام الإيجار"
+
+msgid "Charge Days"
+msgstr "أيام الاحتساب"
+
+msgid "Amount"
+msgstr "المبلغ"
+
+msgid "Line Status"
+msgstr "حالة البند"
+
+msgid "Actual Out"
+msgstr "الخروج الفعلي"
+
+msgid "Actual Return"
+msgstr "الإرجاع الفعلي"
+
+msgid "Billed Upto"
+msgstr "مفوتر حتى"
+
+msgid "Billed Amount"
+msgstr "المبلغ المفوتر"
+
+msgid "Manual Rates"
+msgstr "أسعار يدوية"
+
+msgid "Hire Charge Item"
+msgstr "صنف رسوم الإيجار"
+
+msgid "Pricing Note"
+msgstr "ملاحظة التسعير"
+
+msgid "Customer"
+msgstr "العميل"
+
+msgid "Company"
+msgstr "الشركة"
+
+msgid "Depot"
+msgstr "المستودع"
+
+msgid "Branch"
+msgstr "الفرع"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Rate Card Override"
+msgstr "بطاقة أسعار مخصصة"
+
+msgid "Billing Frequency"
+msgstr "دورية الفوترة"
+
+msgid "End of Hire"
+msgstr "نهاية الإيجار"
+
+msgid "Upfront"
+msgstr "مقدماً"
+
+msgid "Weekly"
+msgstr "أسبوعي"
+
+msgid "Monthly"
+msgstr "شهري"
+
+msgid "Site"
+msgstr "الموقع"
+
+msgid "Site Address"
+msgstr "عنوان الموقع"
+
+msgid "Site Contact"
+msgstr "جهة اتصال الموقع"
+
+msgid "Hired Units"
+msgstr "الوحدات المؤجرة"
+
+msgid "Total Hire Amount"
+msgstr "إجمالي مبلغ الإيجار"
+
+msgid "Total Billed"
+msgstr "إجمالي المفوتر"
+
+msgid "Damage Charges Total"
+msgstr "إجمالي رسوم الأضرار"
+
+msgid "Deposit"
+msgstr "التأمين"
+
+msgid "Deposit Amount"
+msgstr "مبلغ التأمين"
+
+msgid "Deposit Status"
+msgstr "حالة التأمين"
+
+msgid "Not Required"
+msgstr "غير مطلوب"
+
+msgid "Pending"
+msgstr "معلق"
+
+msgid "Received"
+msgstr "مستلم"
+
+msgid "Refunded"
+msgstr "مسترد"
+
+msgid "Terms"
+msgstr "الشروط"
+
+msgid "Movement Type"
+msgstr "نوع الحركة"
+
+msgid "Actual Date/Time"
+msgstr "التاريخ والوقت الفعلي"
+
+msgid "Planned Window From"
+msgstr "نافذة التخطيط من"
+
+msgid "Planned Window To"
+msgstr "نافذة التخطيط إلى"
+
+msgid "Driver Name"
+msgstr "اسم السائق"
+
+msgid "Driver Phone"
+msgstr "هاتف السائق"
+
+msgid "Vehicle"
+msgstr "المركبة"
+
+msgid "From Location"
+msgstr "من موقع"
+
+msgid "To Location"
+msgstr "إلى موقع"
+
+msgid "Units"
+msgstr "الوحدات"
+
+msgid "Damage"
+msgstr "الأضرار"
+
+msgid "Sign-off"
+msgstr "التوقيع"
+
+msgid "Signed By (Customer)"
+msgstr "وقّع (العميل)"
+
+msgid "Customer Signature"
+msgstr "توقيع العميل"
+
+msgid "Direction"
+msgstr "الاتجاه"
+
+msgid "Out"
+msgstr "خروج"
+
+msgid "In"
+msgstr "دخول"
+
+msgid "Meter Reading"
+msgstr "قراءة العداد"
+
+msgid "Fuel Level"
+msgstr "مستوى الوقود"
+
+msgid "Condition"
+msgstr "الحالة الفنية"
+
+msgid "Good"
+msgstr "جيدة"
+
+msgid "Minor Wear"
+msgstr "استهلاك طفيف"
+
+msgid "Damaged"
+msgstr "متضررة"
+
+msgid "Not Working"
+msgstr "لا تعمل"
+
+msgid "Accessories Complete"
+msgstr "الملحقات مكتملة"
+
+msgid "Accessories Missing"
+msgstr "الملحقات الناقصة"
+
+msgid "Photo"
+msgstr "صورة"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Estimated Cost"
+msgstr "التكلفة التقديرية"
+
+msgid "Charge To Customer"
+msgstr "تحميل على العميل"
+
+msgid "Charge Amount"
+msgstr "مبلغ الرسوم"
+
+msgid "Fault Description"
+msgstr "وصف العطل"
+
+msgid "Work Done"
+msgstr "الأعمال المنفذة"
+
+msgid "Labour Cost"
+msgstr "تكلفة العمالة"
+
+msgid "Parts Cost"
+msgstr "تكلفة القطع"
+
+msgid "Total Cost"
+msgstr "إجمالي التكلفة"
+
+msgid "Expected Ready"
+msgstr "الجاهزية المتوقعة"
+
+msgid "Reported On"
+msgstr "تاريخ البلاغ"
+
+msgid "Signed Off By"
+msgstr "اعتمد بواسطة"
+
+msgid "Sign Off and Release Unit"
+msgstr "اعتماد وإعادة الوحدة"
+
+msgid "Unit Code"
+msgstr "رمز الوحدة"
+
+msgid "Unit Name"
+msgstr "اسم الوحدة"
+
+msgid "Serial No"
+msgstr "الرقم التسلسلي"
+
+msgid "Asset"
+msgstr "الأصل"
+
+msgid "Commissioned On"
+msgstr "تاريخ التشغيل"
+
+msgid "Purchase Value"
+msgstr "قيمة الشراء"
+
+msgid "Current Contract"
+msgstr "العقد الحالي"
+
+msgid "Current Customer"
+msgstr "العميل الحالي"
+
+msgid "Current Site"
+msgstr "الموقع الحالي"
+
+msgid "Take Off Fleet"
+msgstr "إخراج من الأسطول"
+
+msgid "Return to Fleet"
+msgstr "إعادة إلى الأسطول"
+
+msgid "Check Availability"
+msgstr "فحص التوفر"
+
+msgid "Check Dates"
+msgstr "فحص التواريخ"
+
+msgid "Movement"
+msgstr "حركة"
+
+msgid "Hire"
+msgstr "الإيجار"
+
+msgid "Create"
+msgstr "إنشاء"
+
+msgid "Add Unit"
+msgstr "إضافة وحدة"
+
+msgid "Extend / Change End"
+msgstr "تمديد / تغيير النهاية"
+
+msgid "Cancel Reserved Line"
+msgstr "إلغاء بند محجوز"
+
+msgid "Hire Invoice"
+msgstr "فاتورة إيجار"
+
+msgid "Collect Deposit"
+msgstr "تحصيل التأمين"
+
+msgid "Refund Deposit"
+msgstr "استرداد التأمين"
+
+msgid "Get Units"
+msgstr "جلب الوحدات"
+
+msgid "Capture Location"
+msgstr "تحديد الموقع"
+
+msgid "Reserve"
+msgstr "حجز"
+
+msgid "Rental Utilization"
+msgstr "استغلال المعدات"
+
+msgid "Rental Revenue per Unit"
+msgstr "إيراد التأجير لكل وحدة"
+
+msgid "Idle Asset Aging"
+msgstr "أعمار المعدات المتوقفة"
+
+msgid "Overdue Returns"
+msgstr "المرتجعات المتأخرة"
+
+msgid "Damage Recovery"
+msgstr "استرداد الأضرار"
+
+msgid "Forward Committed Hire"
+msgstr "الإيجار الملتزم المستقبلي"
+
+msgid "Utilization %"
+msgstr "نسبة الاستغلال %"
+
+msgid "On-hire Days"
+msgstr "أيام التأجير"
+
+msgid "Idle Days"
+msgstr "أيام التوقف"
+
+msgid "Workshop Days"
+msgstr "أيام الورشة"
+
+msgid "Off-fleet Days"
+msgstr "أيام خارج الأسطول"
+
+msgid "Units Available"
+msgstr "وحدات متاحة"
+
+msgid "Units On Hire"
+msgstr "وحدات مؤجرة"
+
+msgid "Units In Workshop"
+msgstr "وحدات في الورشة"
+
+msgid "Overdue Contracts"
+msgstr "عقود متأخرة"
+
+msgid "Double Booking Blocked"
+msgstr "تم منع الحجز المزدوج"
+
+msgid "Missing Rate"
+msgstr "سعر غير موجود"
+
+msgid "Free alternatives"
+msgstr "بدائل متاحة"
+
+msgid "Workshop"
+msgstr "الورشة"
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Equipment"
+msgstr "المعدة"
+
+msgid "Days Overdue"
+msgstr "أيام التأخير"
+
+msgid "Due Back"
+msgstr "موعد الإرجاع"
+
+msgid "Part Day Rule"
+msgstr "قاعدة جزء اليوم"
+
+msgid "Full Day"
+msgstr "يوم كامل"
+
+msgid "Half Day"
+msgstr "نصف يوم"
+
+msgid "Hourly Pro-rata"
+msgstr "بالساعة نسبياً"
+
+msgid "Grace Minutes"
+msgstr "دقائق السماح"
+
+msgid "Days Per Week"
+msgstr "أيام الأسبوع"
+
+msgid "Days Per Month"
+msgstr "أيام الشهر"
+
+msgid "Turnaround Buffer (Hours)"
+msgstr "فترة التجهيز (ساعات)"
+
+msgid "Rebuild Utilization Snapshot"
+msgstr "إعادة بناء لقطة الاستغلال"
+

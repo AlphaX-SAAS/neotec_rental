@@ -1,0 +1,373 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "movement_type",
+  "rental_contract",
+  "customer",
+  "cb1",
+  "company",
+  "movement_datetime",
+  "status",
+  "sb_plan",
+  "planned_from",
+  "planned_to",
+  "cb_plan",
+  "driver_name",
+  "driver_phone",
+  "vehicle_no",
+  "sb_loc",
+  "from_location",
+  "to_location",
+  "cb_loc",
+  "latitude",
+  "longitude",
+  "geo",
+  "sb_items",
+  "items",
+  "sb_damage",
+  "damages",
+  "sb_sign",
+  "signed_by",
+  "customer_signature",
+  "cb_sign",
+  "stock_entry",
+  "remarks",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "RMV-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "idx": 1,
+   "label": "Naming Series",
+   "options": "RMV-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "movement_type",
+   "fieldtype": "Select",
+   "idx": 2,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Movement Type",
+   "options": "Delivery\nPickup\nExchange\nSite Transfer\nDepot Transfer",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.movement_type!='Depot Transfer'",
+   "fieldname": "rental_contract",
+   "fieldtype": "Link",
+   "idx": 3,
+   "in_standard_filter": 1,
+   "label": "Rental Contract",
+   "mandatory_depends_on": "eval:doc.movement_type!='Depot Transfer'",
+   "options": "Rental Contract"
+  },
+  {
+   "fetch_from": "rental_contract.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "idx": 4,
+   "label": "Customer",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 5
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "idx": 6,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "default": "now",
+   "fieldname": "movement_datetime",
+   "fieldtype": "Datetime",
+   "idx": 7,
+   "in_list_view": 1,
+   "label": "Actual Date/Time",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "idx": 8,
+   "in_list_view": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Draft\nPlanned\nCompleted\nCancelled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_plan",
+   "fieldtype": "Section Break",
+   "idx": 9,
+   "label": "Plan and Crew"
+  },
+  {
+   "fieldname": "planned_from",
+   "fieldtype": "Datetime",
+   "idx": 10,
+   "label": "Planned Window From"
+  },
+  {
+   "fieldname": "planned_to",
+   "fieldtype": "Datetime",
+   "idx": 11,
+   "label": "Planned Window To"
+  },
+  {
+   "fieldname": "cb_plan",
+   "fieldtype": "Column Break",
+   "idx": 12
+  },
+  {
+   "fieldname": "driver_name",
+   "fieldtype": "Data",
+   "idx": 13,
+   "label": "Driver Name"
+  },
+  {
+   "fieldname": "driver_phone",
+   "fieldtype": "Data",
+   "idx": 14,
+   "label": "Driver Phone",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "vehicle_no",
+   "fieldtype": "Data",
+   "idx": 15,
+   "label": "Vehicle"
+  },
+  {
+   "fieldname": "sb_loc",
+   "fieldtype": "Section Break",
+   "idx": 16,
+   "label": "Locations"
+  },
+  {
+   "fieldname": "from_location",
+   "fieldtype": "Small Text",
+   "idx": 17,
+   "label": "From Location"
+  },
+  {
+   "fieldname": "to_location",
+   "fieldtype": "Small Text",
+   "idx": 18,
+   "label": "To Location"
+  },
+  {
+   "fieldname": "cb_loc",
+   "fieldtype": "Column Break",
+   "idx": 19
+  },
+  {
+   "fieldname": "latitude",
+   "fieldtype": "Float",
+   "idx": 20,
+   "label": "Latitude",
+   "precision": "7"
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Float",
+   "idx": 21,
+   "label": "Longitude",
+   "precision": "7"
+  },
+  {
+   "fieldname": "geo",
+   "fieldtype": "Geolocation",
+   "idx": 22,
+   "label": "Map"
+  },
+  {
+   "fieldname": "sb_items",
+   "fieldtype": "Section Break",
+   "idx": 23,
+   "label": "Units"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "idx": 24,
+   "label": "Items",
+   "options": "Rental Movement Item",
+   "reqd": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_damage",
+   "fieldtype": "Section Break",
+   "idx": 25,
+   "label": "Damage"
+  },
+  {
+   "fieldname": "damages",
+   "fieldtype": "Table",
+   "idx": 26,
+   "label": "Damages",
+   "options": "Rental Damage Line"
+  },
+  {
+   "fieldname": "sb_sign",
+   "fieldtype": "Section Break",
+   "idx": 27,
+   "label": "Sign-off"
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Data",
+   "idx": 28,
+   "label": "Signed By (Customer)"
+  },
+  {
+   "fieldname": "customer_signature",
+   "fieldtype": "Signature",
+   "idx": 29,
+   "label": "Customer Signature"
+  },
+  {
+   "fieldname": "cb_sign",
+   "fieldtype": "Column Break",
+   "idx": 30
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "stock_entry",
+   "fieldtype": "Link",
+   "idx": 31,
+   "label": "Stock Entry",
+   "no_copy": 1,
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "idx": 32,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "idx": 33,
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Rental Movement",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Movement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Yard",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Hire Desk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Workshop",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Accounts",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

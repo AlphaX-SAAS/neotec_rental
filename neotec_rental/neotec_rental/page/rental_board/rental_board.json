@@ -1,0 +1,27 @@
+{
+ "content": null,
+ "creation": "2026-12-15 08:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "calendar",
+ "idx": 0,
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "rental-board",
+ "owner": "Administrator",
+ "page_name": "rental-board",
+ "roles": [
+  {"role": "Rental Manager"},
+  {"role": "Rental Hire Desk"},
+  {"role": "Rental Yard"},
+  {"role": "Rental Workshop"},
+  {"role": "Rental Accounts"},
+  {"role": "System Manager"}
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Rental Availability Board"
+}

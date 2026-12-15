@@ -1,0 +1,149 @@
+{
+ "actions": [],
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "direction",
+  "rental_unit",
+  "contract_item",
+  "item_name",
+  "to_depot",
+  "cb1",
+  "meter_reading",
+  "fuel_level",
+  "condition",
+  "accessories_ok",
+  "accessories_missing",
+  "cb2",
+  "photo",
+  "photo_2",
+  "notes"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "direction",
+   "fieldtype": "Select",
+   "idx": 1,
+   "in_list_view": 1,
+   "label": "Direction",
+   "options": "Out\nIn",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "rental_unit",
+   "fieldtype": "Link",
+   "idx": 2,
+   "in_list_view": 1,
+   "label": "Rental Unit",
+   "options": "Rental Unit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contract_item",
+   "fieldtype": "Data",
+   "idx": 3,
+   "label": "Contract Line",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "rental_unit.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "idx": 4,
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "description": "Depot transfers only",
+   "fieldname": "to_depot",
+   "fieldtype": "Link",
+   "idx": 5,
+   "label": "To Depot",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 6
+  },
+  {
+   "columns": 1,
+   "fieldname": "meter_reading",
+   "fieldtype": "Float",
+   "idx": 7,
+   "in_list_view": 1,
+   "label": "Meter Reading"
+  },
+  {
+   "columns": 1,
+   "fieldname": "fuel_level",
+   "fieldtype": "Percent",
+   "idx": 8,
+   "in_list_view": 1,
+   "label": "Fuel Level"
+  },
+  {
+   "columns": 2,
+   "default": "Good",
+   "fieldname": "condition",
+   "fieldtype": "Select",
+   "idx": 9,
+   "in_list_view": 1,
+   "label": "Condition",
+   "options": "Good\nMinor Wear\nDamaged\nNot Working"
+  },
+  {
+   "default": "1",
+   "fieldname": "accessories_ok",
+   "fieldtype": "Check",
+   "idx": 10,
+   "label": "Accessories Complete"
+  },
+  {
+   "depends_on": "eval:!doc.accessories_ok",
+   "fieldname": "accessories_missing",
+   "fieldtype": "Small Text",
+   "idx": 11,
+   "label": "Accessories Missing"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break",
+   "idx": 12
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "idx": 13,
+   "label": "Photo"
+  },
+  {
+   "fieldname": "photo_2",
+   "fieldtype": "Attach Image",
+   "idx": 14,
+   "label": "Photo 2"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "idx": 15,
+   "label": "Notes"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Movement Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

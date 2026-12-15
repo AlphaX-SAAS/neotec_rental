@@ -1,0 +1,356 @@
+{
+ "actions": [],
+ "autoname": "field:unit_code",
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "unit_code",
+  "unit_name",
+  "item",
+  "item_name",
+  "item_group",
+  "cb1",
+  "status",
+  "company",
+  "depot",
+  "branch",
+  "image",
+  "sb_link",
+  "serial_no",
+  "asset",
+  "cb_link",
+  "commissioned_on",
+  "off_fleet_on",
+  "purchase_value",
+  "sb_now",
+  "current_contract",
+  "current_customer",
+  "cb_now",
+  "current_site",
+  "sb_cond",
+  "meter_reading",
+  "meter_uom",
+  "cb_cond",
+  "fuel_level",
+  "last_condition_on",
+  "sb_notes",
+  "standard_accessories",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "unit_code",
+   "fieldtype": "Data",
+   "idx": 1,
+   "in_list_view": 1,
+   "label": "Unit Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "unit_name",
+   "fieldtype": "Data",
+   "idx": 2,
+   "in_list_view": 1,
+   "label": "Unit Name"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "idx": 3,
+   "in_standard_filter": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "item.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "idx": 4,
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "item.item_group",
+   "fieldname": "item_group",
+   "fieldtype": "Link",
+   "idx": 5,
+   "in_standard_filter": 1,
+   "label": "Item Group",
+   "options": "Item Group",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 6
+  },
+  {
+   "default": "Available",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "idx": 7,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Available\nOn Hire\nUnder Repair\nOff Fleet",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "idx": 8,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "depot",
+   "fieldtype": "Link",
+   "idx": 9,
+   "in_standard_filter": 1,
+   "label": "Depot",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "idx": 10,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "idx": 11,
+   "label": "Image"
+  },
+  {
+   "fieldname": "sb_link",
+   "fieldtype": "Section Break",
+   "idx": 12,
+   "label": "Asset Backing"
+  },
+  {
+   "fieldname": "serial_no",
+   "fieldtype": "Link",
+   "idx": 13,
+   "label": "Serial No",
+   "options": "Serial No"
+  },
+  {
+   "fieldname": "asset",
+   "fieldtype": "Link",
+   "idx": 14,
+   "label": "Asset",
+   "options": "Asset"
+  },
+  {
+   "fieldname": "cb_link",
+   "fieldtype": "Column Break",
+   "idx": 15
+  },
+  {
+   "fieldname": "commissioned_on",
+   "fieldtype": "Date",
+   "idx": 16,
+   "label": "Commissioned On"
+  },
+  {
+   "fieldname": "off_fleet_on",
+   "fieldtype": "Date",
+   "idx": 17,
+   "label": "Off Fleet On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "purchase_value",
+   "fieldtype": "Currency",
+   "idx": 18,
+   "label": "Purchase Value"
+  },
+  {
+   "fieldname": "sb_now",
+   "fieldtype": "Section Break",
+   "idx": 19,
+   "label": "Current Hire"
+  },
+  {
+   "fieldname": "current_contract",
+   "fieldtype": "Link",
+   "idx": 20,
+   "label": "Current Contract",
+   "options": "Rental Contract",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_customer",
+   "fieldtype": "Link",
+   "idx": 21,
+   "label": "Current Customer",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_now",
+   "fieldtype": "Column Break",
+   "idx": 22
+  },
+  {
+   "fieldname": "current_site",
+   "fieldtype": "Small Text",
+   "idx": 23,
+   "label": "Current Site",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_cond",
+   "fieldtype": "Section Break",
+   "idx": 24,
+   "label": "Last Recorded Condition"
+  },
+  {
+   "fieldname": "meter_reading",
+   "fieldtype": "Float",
+   "idx": 25,
+   "label": "Meter Reading",
+   "read_only": 1
+  },
+  {
+   "default": "Hours",
+   "fieldname": "meter_uom",
+   "fieldtype": "Data",
+   "idx": 26,
+   "label": "Meter Unit"
+  },
+  {
+   "fieldname": "cb_cond",
+   "fieldtype": "Column Break",
+   "idx": 27
+  },
+  {
+   "fieldname": "fuel_level",
+   "fieldtype": "Percent",
+   "idx": 28,
+   "label": "Fuel Level",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_condition_on",
+   "fieldtype": "Datetime",
+   "idx": 29,
+   "label": "Last Condition On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_notes",
+   "fieldtype": "Section Break",
+   "idx": 30,
+   "label": "Notes"
+  },
+  {
+   "fieldname": "standard_accessories",
+   "fieldtype": "Small Text",
+   "idx": 31,
+   "label": "Standard Accessories"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "idx": 32,
+   "label": "Notes"
+  }
+ ],
+ "image_field": "image",
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Unit",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Yard",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Workshop",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Hire Desk",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Accounts",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "unit_name,item,serial_no",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "unit_name",
+ "track_changes": 1
+}

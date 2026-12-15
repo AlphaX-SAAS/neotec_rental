@@ -1,0 +1,314 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"nr000\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Neotec Rental</b></span>\", \"col\": 12}}, {\"id\": \"nr001\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units Available\", \"col\": 3}}, {\"id\": \"nr002\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units On Hire\", \"col\": 3}}, {\"id\": \"nr003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Units In Workshop\", \"col\": 3}}, {\"id\": \"nr004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Overdue Contracts\", \"col\": 3}}, {\"id\": \"nr005\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr006\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Availability Board\", \"col\": 4}}, {\"id\": \"nr007\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Contract\", \"col\": 4}}, {\"id\": \"nr008\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Movement\", \"col\": 4}}, {\"id\": \"nr009\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Unit\", \"col\": 4}}, {\"id\": \"nr010\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Service Order\", \"col\": 4}}, {\"id\": \"nr011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Utilization\", \"col\": 4}}, {\"id\": \"nr012\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"nr013\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Modules</b></span>\", \"col\": 12}}, {\"id\": \"nr014\", \"type\": \"card\", \"data\": {\"card_name\": \"Hire Desk\", \"col\": 4}}, {\"id\": \"nr015\", \"type\": \"card\", \"data\": {\"card_name\": \"Yard and Logistics\", \"col\": 4}}, {\"id\": \"nr016\", \"type\": \"card\", \"data\": {\"card_name\": \"Workshop\", \"col\": 4}}, {\"id\": \"nr017\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"nr018\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-12-15 08:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "calendar",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Neotec Rental",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hire Desk",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rental Contract",
+   "link_count": 0,
+   "link_to": "Rental Contract",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Availability Board",
+   "link_count": 0,
+   "link_to": "rental-board",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Customer",
+   "link_count": 0,
+   "link_to": "Customer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Yard and Logistics",
+   "link_count": 2,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rental Movement",
+   "link_count": 0,
+   "link_to": "Rental Movement",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rental Unit",
+   "link_count": 0,
+   "link_to": "Rental Unit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Workshop",
+   "link_count": 1,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rental Service Order",
+   "link_count": 0,
+   "link_to": "Rental Service Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rental Rate Card",
+   "link_count": 0,
+   "link_to": "Rental Rate Card",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rental Settings",
+   "link_count": 0,
+   "link_to": "Rental Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Item",
+   "link_count": 0,
+   "link_to": "Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 6,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Rental Utilization",
+   "link_count": 0,
+   "link_to": "Rental Utilization",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Rental Revenue per Unit",
+   "link_count": 0,
+   "link_to": "Rental Revenue per Unit",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Idle Asset Aging",
+   "link_count": 0,
+   "link_to": "Idle Asset Aging",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Overdue Returns",
+   "link_count": 0,
+   "link_to": "Overdue Returns",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Damage Recovery",
+   "link_count": 0,
+   "link_to": "Damage Recovery",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Forward Committed Hire",
+   "link_count": 0,
+   "link_to": "Forward Committed Hire",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Neotec Rental",
+ "number_cards": [
+  {
+   "label": "Units Available",
+   "number_card_name": "Units Available"
+  },
+  {
+   "label": "Units On Hire",
+   "number_card_name": "Units On Hire"
+  },
+  {
+   "label": "Units In Workshop",
+   "number_card_name": "Units In Workshop"
+  },
+  {
+   "label": "Overdue Contracts",
+   "number_card_name": "Overdue Contracts"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Rental Manager"
+  },
+  {
+   "role": "Rental Hire Desk"
+  },
+  {
+   "role": "Rental Yard"
+  },
+  {
+   "role": "Rental Workshop"
+  },
+  {
+   "role": "Rental Accounts"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 30.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Availability Board",
+   "link_to": "rental-board",
+   "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "label": "Rental Contract",
+   "link_to": "Rental Contract",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "",
+   "label": "Rental Movement",
+   "link_to": "Rental Movement",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "label": "Rental Unit",
+   "link_to": "Rental Unit",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "label": "Rental Service Order",
+   "link_to": "Rental Service Order",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "",
+   "label": "Rental Utilization",
+   "link_to": "Rental Utilization",
+   "type": "Report"
+  }
+ ],
+ "title": "Neotec Rental"
+}

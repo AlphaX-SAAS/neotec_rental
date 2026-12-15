@@ -1,0 +1,283 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "rental_unit",
+  "item_name",
+  "company",
+  "cb1",
+  "status",
+  "reported_on",
+  "expected_ready",
+  "sb_src",
+  "source_movement",
+  "rental_contract",
+  "cb_src",
+  "asset_repair",
+  "sb_work",
+  "fault_description",
+  "work_done",
+  "cb_work",
+  "labour_cost",
+  "parts_cost",
+  "total_cost",
+  "sb_sign",
+  "signed_off_by",
+  "signed_off_on"
+ ],
+ "fields": [
+  {
+   "default": "RSO-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "idx": 1,
+   "label": "Naming Series",
+   "options": "RSO-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rental_unit",
+   "fieldtype": "Link",
+   "idx": 2,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Rental Unit",
+   "options": "Rental Unit",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "rental_unit.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "idx": 3,
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "idx": 4,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 5
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "idx": 6,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Open\nIn Progress\nCompleted\nCancelled"
+  },
+  {
+   "default": "now",
+   "fieldname": "reported_on",
+   "fieldtype": "Datetime",
+   "idx": 7,
+   "label": "Reported On",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expected_ready",
+   "fieldtype": "Date",
+   "idx": 8,
+   "label": "Expected Ready"
+  },
+  {
+   "fieldname": "sb_src",
+   "fieldtype": "Section Break",
+   "idx": 9,
+   "label": "Source"
+  },
+  {
+   "fieldname": "source_movement",
+   "fieldtype": "Link",
+   "idx": 10,
+   "label": "Source Movement",
+   "options": "Rental Movement",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rental_contract",
+   "fieldtype": "Link",
+   "idx": 11,
+   "label": "Rental Contract",
+   "options": "Rental Contract",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_src",
+   "fieldtype": "Column Break",
+   "idx": 12
+  },
+  {
+   "fieldname": "asset_repair",
+   "fieldtype": "Link",
+   "idx": 13,
+   "label": "Asset Repair",
+   "options": "Asset Repair"
+  },
+  {
+   "fieldname": "sb_work",
+   "fieldtype": "Section Break",
+   "idx": 14,
+   "label": "Work"
+  },
+  {
+   "fieldname": "fault_description",
+   "fieldtype": "Text",
+   "idx": 15,
+   "label": "Fault Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_done",
+   "fieldtype": "Text",
+   "idx": 16,
+   "label": "Work Done"
+  },
+  {
+   "fieldname": "cb_work",
+   "fieldtype": "Column Break",
+   "idx": 17
+  },
+  {
+   "fieldname": "labour_cost",
+   "fieldtype": "Currency",
+   "idx": 18,
+   "label": "Labour Cost"
+  },
+  {
+   "fieldname": "parts_cost",
+   "fieldtype": "Currency",
+   "idx": 19,
+   "label": "Parts Cost"
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "idx": 20,
+   "label": "Total Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_sign",
+   "fieldtype": "Section Break",
+   "idx": 21,
+   "label": "Sign-off"
+  },
+  {
+   "fieldname": "signed_off_by",
+   "fieldtype": "Link",
+   "idx": 22,
+   "label": "Signed Off By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_off_on",
+   "fieldtype": "Datetime",
+   "idx": 23,
+   "label": "Signed Off On",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Service Order",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Workshop",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Yard",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Hire Desk",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Accounts",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "rental_unit",
+ "track_changes": 1
+}

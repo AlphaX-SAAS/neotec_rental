@@ -1,0 +1,252 @@
+{
+ "actions": [],
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "rental_unit",
+  "item",
+  "item_name",
+  "hire_start",
+  "hire_end",
+  "line_status",
+  "cb_rate",
+  "rate_override",
+  "rate_card",
+  "daily_rate",
+  "weekly_rate",
+  "monthly_rate",
+  "min_hire_days",
+  "hire_item",
+  "charge_days",
+  "amount",
+  "pricing_note",
+  "sb_track",
+  "actual_out",
+  "actual_return",
+  "out_movement",
+  "return_movement",
+  "cb_track",
+  "billed_upto",
+  "billed_amount"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "rental_unit",
+   "fieldtype": "Link",
+   "idx": 1,
+   "in_list_view": 1,
+   "label": "Rental Unit",
+   "options": "Rental Unit",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "rental_unit.item",
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "idx": 2,
+   "label": "Item",
+   "options": "Item",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "rental_unit.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "idx": 3,
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "hire_start",
+   "fieldtype": "Datetime",
+   "idx": 4,
+   "in_list_view": 1,
+   "label": "Hire Start",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "columns": 2,
+   "fieldname": "hire_end",
+   "fieldtype": "Datetime",
+   "idx": 5,
+   "in_list_view": 1,
+   "label": "Hire End",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "columns": 1,
+   "default": "Draft",
+   "fieldname": "line_status",
+   "fieldtype": "Select",
+   "idx": 6,
+   "in_list_view": 1,
+   "label": "Line Status",
+   "options": "Draft\nReserved\nOn Hire\nReturned\nCancelled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_rate",
+   "fieldtype": "Column Break",
+   "idx": 7
+  },
+  {
+   "fieldname": "rate_override",
+   "fieldtype": "Check",
+   "idx": 8,
+   "label": "Manual Rates"
+  },
+  {
+   "fieldname": "rate_card",
+   "fieldtype": "Link",
+   "idx": 9,
+   "label": "Rate Card",
+   "options": "Rental Rate Card",
+   "read_only": 1
+  },
+  {
+   "fieldname": "daily_rate",
+   "fieldtype": "Currency",
+   "idx": 10,
+   "label": "Daily Rate",
+   "options": "currency",
+   "read_only_depends_on": "eval:!doc.rate_override"
+  },
+  {
+   "fieldname": "weekly_rate",
+   "fieldtype": "Currency",
+   "idx": 11,
+   "label": "Weekly Rate",
+   "options": "currency",
+   "read_only_depends_on": "eval:!doc.rate_override"
+  },
+  {
+   "fieldname": "monthly_rate",
+   "fieldtype": "Currency",
+   "idx": 12,
+   "label": "Monthly Rate",
+   "options": "currency",
+   "read_only_depends_on": "eval:!doc.rate_override"
+  },
+  {
+   "fieldname": "min_hire_days",
+   "fieldtype": "Float",
+   "idx": 13,
+   "label": "Min Hire Days",
+   "read_only_depends_on": "eval:!doc.rate_override"
+  },
+  {
+   "fieldname": "hire_item",
+   "fieldtype": "Link",
+   "idx": 14,
+   "label": "Hire Charge Item",
+   "options": "Item"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "charge_days",
+   "fieldtype": "Float",
+   "idx": 15,
+   "label": "Charge Days",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "columns": 2,
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "idx": 16,
+   "in_list_view": 1,
+   "label": "Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "pricing_note",
+   "fieldtype": "Small Text",
+   "idx": 17,
+   "label": "Pricing Note",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_track",
+   "fieldtype": "Section Break",
+   "idx": 18,
+   "label": "Tracking"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "actual_out",
+   "fieldtype": "Datetime",
+   "idx": 19,
+   "label": "Actual Out",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "actual_return",
+   "fieldtype": "Datetime",
+   "idx": 20,
+   "label": "Actual Return",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "out_movement",
+   "fieldtype": "Link",
+   "idx": 21,
+   "label": "Out Movement",
+   "options": "Rental Movement",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "return_movement",
+   "fieldtype": "Link",
+   "idx": 22,
+   "label": "Return Movement",
+   "options": "Rental Movement",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_track",
+   "fieldtype": "Column Break",
+   "idx": 23
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "billed_upto",
+   "fieldtype": "Datetime",
+   "idx": 24,
+   "label": "Billed Upto",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "billed_amount",
+   "fieldtype": "Currency",
+   "idx": 25,
+   "label": "Billed Amount",
+   "options": "currency",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Contract Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

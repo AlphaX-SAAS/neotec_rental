@@ -1,0 +1,107 @@
+{
+ "actions": [],
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "applies_to",
+  "item",
+  "item_group",
+  "hire_item",
+  "cb1",
+  "daily_rate",
+  "weekly_rate",
+  "monthly_rate",
+  "min_hire_days"
+ ],
+ "fields": [
+  {
+   "default": "Item",
+   "fieldname": "applies_to",
+   "fieldtype": "Select",
+   "idx": 1,
+   "in_list_view": 1,
+   "label": "Applies To",
+   "options": "Item\nItem Group",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.applies_to=='Item'",
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "idx": 2,
+   "in_list_view": 1,
+   "label": "Item",
+   "mandatory_depends_on": "eval:doc.applies_to=='Item'",
+   "options": "Item"
+  },
+  {
+   "depends_on": "eval:doc.applies_to=='Item Group'",
+   "fieldname": "item_group",
+   "fieldtype": "Link",
+   "idx": 3,
+   "in_list_view": 1,
+   "label": "Item Group",
+   "mandatory_depends_on": "eval:doc.applies_to=='Item Group'",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "hire_item",
+   "fieldtype": "Link",
+   "idx": 4,
+   "label": "Hire Charge Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 5
+  },
+  {
+   "fieldname": "daily_rate",
+   "fieldtype": "Currency",
+   "idx": 6,
+   "in_list_view": 1,
+   "label": "Daily Rate",
+   "options": "currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "weekly_rate",
+   "fieldtype": "Currency",
+   "idx": 7,
+   "in_list_view": 1,
+   "label": "Weekly Rate",
+   "options": "currency"
+  },
+  {
+   "fieldname": "monthly_rate",
+   "fieldtype": "Currency",
+   "idx": 8,
+   "in_list_view": 1,
+   "label": "Monthly Rate",
+   "options": "currency"
+  },
+  {
+   "default": "1",
+   "fieldname": "min_hire_days",
+   "fieldtype": "Float",
+   "idx": 9,
+   "label": "Min Hire Days"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Rate Card Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

@@ -1,0 +1,23 @@
+[project]
+name = "neotec_rental"
+authors = [{ name = "Neotec Integrated Solutions", email = "support@neotec.ai" }]
+description = "Neotec Rental - equipment hire management for Frappe/ERPNext v15 and v16"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"
+erpnext = ">=15.0.0,<17.0.0"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.format]
+indent-style = "tab"

@@ -1,0 +1,184 @@
+Neotec Rental,نيوتك للتأجير
+Rental Contract,عقد تأجير
+Rental Contract Item,بند عقد التأجير
+Rental Unit,وحدة تأجير
+Rental Movement,حركة تأجير
+Rental Movement Item,بند حركة التأجير
+Rental Rate Card,بطاقة أسعار التأجير
+Rental Rate Card Item,بند بطاقة الأسعار
+Rental Service Order,أمر صيانة
+Rental Settings,إعدادات التأجير
+Rental Damage Line,بند ضرر
+Rental Utilization Snapshot,لقطة الاستغلال
+Rental Availability Board,لوحة توفر المعدات
+Availability Board,لوحة التوفر
+Rental Manager,مدير التأجير
+Rental Hire Desk,مكتب التأجير
+Rental Yard,ساحة المعدات
+Rental Workshop,ورشة الصيانة
+Rental Accounts,حسابات التأجير
+Available,متاحة
+On Hire,مؤجرة
+Under Repair,تحت الصيانة
+Off Fleet,خارج الأسطول
+Reserved,محجوزة
+Returned,مرتجعة
+Draft,مسودة
+Active,نشط
+Partially Returned,مرتجع جزئياً
+Overdue,متأخر
+Completed,مكتمل
+Cancelled,ملغى
+Delivery,تسليم
+Pickup,استلام
+Exchange,استبدال
+Site Transfer,نقل بين المواقع
+Depot Transfer,نقل بين المستودعات
+Planned,مخطط
+Open,مفتوح
+In Progress,قيد التنفيذ
+Hire Start,بداية الإيجار
+Hire End,نهاية الإيجار
+Default Hire Start,بداية الإيجار الافتراضية
+Default Hire End,نهاية الإيجار الافتراضية
+Daily Rate,السعر اليومي
+Weekly Rate,السعر الأسبوعي
+Monthly Rate,السعر الشهري
+Min Hire Days,الحد الأدنى لأيام الإيجار
+Charge Days,أيام الاحتساب
+Amount,المبلغ
+Line Status,حالة البند
+Actual Out,الخروج الفعلي
+Actual Return,الإرجاع الفعلي
+Billed Upto,مفوتر حتى
+Billed Amount,المبلغ المفوتر
+Manual Rates,أسعار يدوية
+Hire Charge Item,صنف رسوم الإيجار
+Pricing Note,ملاحظة التسعير
+Customer,العميل
+Company,الشركة
+Depot,المستودع
+Branch,الفرع
+Status,الحالة
+Rate Card Override,بطاقة أسعار مخصصة
+Billing Frequency,دورية الفوترة
+End of Hire,نهاية الإيجار
+Upfront,مقدماً
+Weekly,أسبوعي
+Monthly,شهري
+Site,الموقع
+Site Address,عنوان الموقع
+Site Contact,جهة اتصال الموقع
+Hired Units,الوحدات المؤجرة
+Total Hire Amount,إجمالي مبلغ الإيجار
+Total Billed,إجمالي المفوتر
+Damage Charges Total,إجمالي رسوم الأضرار
+Deposit,التأمين
+Deposit Amount,مبلغ التأمين
+Deposit Status,حالة التأمين
+Not Required,غير مطلوب
+Pending,معلق
+Received,مستلم
+Refunded,مسترد
+Terms,الشروط
+Movement Type,نوع الحركة
+Actual Date/Time,التاريخ والوقت الفعلي
+Planned Window From,نافذة التخطيط من
+Planned Window To,نافذة التخطيط إلى
+Driver Name,اسم السائق
+Driver Phone,هاتف السائق
+Vehicle,المركبة
+From Location,من موقع
+To Location,إلى موقع
+Units,الوحدات
+Damage,الأضرار
+Sign-off,التوقيع
+Signed By (Customer),وقّع (العميل)
+Customer Signature,توقيع العميل
+Direction,الاتجاه
+Out,خروج
+In,دخول
+Meter Reading,قراءة العداد
+Fuel Level,مستوى الوقود
+Condition,الحالة الفنية
+Good,جيدة
+Minor Wear,استهلاك طفيف
+Damaged,متضررة
+Not Working,لا تعمل
+Accessories Complete,الملحقات مكتملة
+Accessories Missing,الملحقات الناقصة
+Photo,صورة
+Description,الوصف
+Estimated Cost,التكلفة التقديرية
+Charge To Customer,تحميل على العميل
+Charge Amount,مبلغ الرسوم
+Fault Description,وصف العطل
+Work Done,الأعمال المنفذة
+Labour Cost,تكلفة العمالة
+Parts Cost,تكلفة القطع
+Total Cost,إجمالي التكلفة
+Expected Ready,الجاهزية المتوقعة
+Reported On,تاريخ البلاغ
+Signed Off By,اعتمد بواسطة
+Sign Off and Release Unit,اعتماد وإعادة الوحدة
+Unit Code,رمز الوحدة
+Unit Name,اسم الوحدة
+Serial No,الرقم التسلسلي
+Asset,الأصل
+Commissioned On,تاريخ التشغيل
+Purchase Value,قيمة الشراء
+Current Contract,العقد الحالي
+Current Customer,العميل الحالي
+Current Site,الموقع الحالي
+Take Off Fleet,إخراج من الأسطول
+Return to Fleet,إعادة إلى الأسطول
+Check Availability,فحص التوفر
+Check Dates,فحص التواريخ
+Movement,حركة
+Hire,الإيجار
+Create,إنشاء
+Add Unit,إضافة وحدة
+Extend / Change End,تمديد / تغيير النهاية
+Cancel Reserved Line,إلغاء بند محجوز
+Hire Invoice,فاتورة إيجار
+Collect Deposit,تحصيل التأمين
+Refund Deposit,استرداد التأمين
+Get Units,جلب الوحدات
+Capture Location,تحديد الموقع
+Reserve,حجز
+Rental Utilization,استغلال المعدات
+Rental Revenue per Unit,إيراد التأجير لكل وحدة
+Idle Asset Aging,أعمار المعدات المتوقفة
+Overdue Returns,المرتجعات المتأخرة
+Damage Recovery,استرداد الأضرار
+Forward Committed Hire,الإيجار الملتزم المستقبلي
+Utilization %,نسبة الاستغلال %
+On-hire Days,أيام التأجير
+Idle Days,أيام التوقف
+Workshop Days,أيام الورشة
+Off-fleet Days,أيام خارج الأسطول
+Units Available,وحدات متاحة
+Units On Hire,وحدات مؤجرة
+Units In Workshop,وحدات في الورشة
+Overdue Contracts,عقود متأخرة
+Double Booking Blocked,تم منع الحجز المزدوج
+Missing Rate,سعر غير موجود
+Free alternatives,بدائل متاحة
+Workshop,الورشة
+Today,اليوم
+Previous,السابق
+Next,التالي
+Refresh,تحديث
+Category,الفئة
+Equipment,المعدة
+Days Overdue,أيام التأخير
+Due Back,موعد الإرجاع
+Part Day Rule,قاعدة جزء اليوم
+Full Day,يوم كامل
+Half Day,نصف يوم
+Hourly Pro-rata,بالساعة نسبياً
+Grace Minutes,دقائق السماح
+Days Per Week,أيام الأسبوع
+Days Per Month,أيام الشهر
+Turnaround Buffer (Hours),فترة التجهيز (ساعات)
+Rebuild Utilization Snapshot,إعادة بناء لقطة الاستغلال

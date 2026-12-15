@@ -1,0 +1,7 @@
+Copyright (c) 2026 Neotec Integrated Solutions. All rights reserved.
+
+This software is licensed, not sold. Use is permitted only under a written licence
+agreement with Neotec Integrated Solutions. Redistribution, resale or publication
+of the source code, in whole or in part, is not permitted without written consent.
+
+Support: support@neotec.ai

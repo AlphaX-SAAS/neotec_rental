@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "rental_unit",
+  "description",
+  "photo",
+  "cb1",
+  "estimated_cost",
+  "charge_to_customer",
+  "charge_amount",
+  "charge_item",
+  "sales_invoice"
+ ],
+ "fields": [
+  {
+   "fieldname": "rental_unit",
+   "fieldtype": "Link",
+   "idx": 1,
+   "in_list_view": 1,
+   "label": "Rental Unit",
+   "options": "Rental Unit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "idx": 2,
+   "in_list_view": 1,
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "idx": 3,
+   "label": "Photo"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 4
+  },
+  {
+   "fieldname": "estimated_cost",
+   "fieldtype": "Currency",
+   "idx": 5,
+   "in_list_view": 1,
+   "label": "Estimated Cost"
+  },
+  {
+   "default": "1",
+   "fieldname": "charge_to_customer",
+   "fieldtype": "Check",
+   "idx": 6,
+   "label": "Charge To Customer"
+  },
+  {
+   "depends_on": "charge_to_customer",
+   "fieldname": "charge_amount",
+   "fieldtype": "Currency",
+   "idx": 7,
+   "in_list_view": 1,
+   "label": "Charge Amount"
+  },
+  {
+   "depends_on": "charge_to_customer",
+   "fieldname": "charge_item",
+   "fieldtype": "Link",
+   "idx": 8,
+   "label": "Charge Item",
+   "options": "Item"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "idx": 9,
+   "label": "Sales Invoice",
+   "no_copy": 1,
+   "options": "Sales Invoice",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Damage Line",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

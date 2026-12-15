@@ -1,0 +1,460 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "customer",
+  "customer_name",
+  "contract_date",
+  "cb1",
+  "company",
+  "currency",
+  "depot",
+  "branch",
+  "cb2",
+  "status",
+  "rate_card",
+  "billing_frequency",
+  "sb_site",
+  "site_address",
+  "site_address_display",
+  "cb_site",
+  "site_contact",
+  "site_contact_phone",
+  "sb_items",
+  "hire_start",
+  "cb_dates",
+  "hire_end",
+  "items",
+  "sb_totals",
+  "total_hire_amount",
+  "total_billed",
+  "cb_tot",
+  "damage_charges_total",
+  "billed_upto",
+  "sb_dep",
+  "deposit_amount",
+  "deposit_status",
+  "cb_dep",
+  "deposit_payment_entry",
+  "sb_terms",
+  "tc_name",
+  "terms",
+  "sb_meta",
+  "overdue_flagged_on",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "RC-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "idx": 1,
+   "label": "Naming Series",
+   "options": "RC-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "idx": 2,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "customer.customer_name",
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "idx": 3,
+   "in_list_view": 1,
+   "label": "Customer Name",
+   "read_only": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "contract_date",
+   "fieldtype": "Date",
+   "idx": 4,
+   "label": "Contract Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 5
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "idx": 6,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "idx": 7,
+   "label": "Currency",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "depot",
+   "fieldtype": "Link",
+   "idx": 8,
+   "in_standard_filter": 1,
+   "label": "Depot",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "idx": 9,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break",
+   "idx": 10
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "idx": 11,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Draft\nReserved\nActive\nPartially Returned\nOverdue\nCompleted\nCancelled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate_card",
+   "fieldtype": "Link",
+   "idx": 12,
+   "label": "Rate Card Override",
+   "options": "Rental Rate Card"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "End of Hire",
+   "fieldname": "billing_frequency",
+   "fieldtype": "Select",
+   "idx": 13,
+   "label": "Billing Frequency",
+   "options": "End of Hire\nUpfront\nWeekly\nMonthly"
+  },
+  {
+   "fieldname": "sb_site",
+   "fieldtype": "Section Break",
+   "idx": 14,
+   "label": "Site"
+  },
+  {
+   "fieldname": "site_address",
+   "fieldtype": "Link",
+   "idx": 15,
+   "label": "Site Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "site_address_display",
+   "fieldtype": "Small Text",
+   "idx": 16,
+   "label": "Site Address Display",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_site",
+   "fieldtype": "Column Break",
+   "idx": 17
+  },
+  {
+   "fieldname": "site_contact",
+   "fieldtype": "Link",
+   "idx": 18,
+   "label": "Site Contact",
+   "options": "Contact"
+  },
+  {
+   "fieldname": "site_contact_phone",
+   "fieldtype": "Data",
+   "idx": 19,
+   "label": "Site Contact Phone",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "sb_items",
+   "fieldtype": "Section Break",
+   "idx": 20,
+   "label": "Hired Units"
+  },
+  {
+   "description": "Used for new lines. Each line keeps its own dates.",
+   "fieldname": "hire_start",
+   "fieldtype": "Datetime",
+   "idx": 21,
+   "label": "Default Hire Start"
+  },
+  {
+   "fieldname": "cb_dates",
+   "fieldtype": "Column Break",
+   "idx": 22
+  },
+  {
+   "fieldname": "hire_end",
+   "fieldtype": "Datetime",
+   "idx": 23,
+   "label": "Default Hire End"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "idx": 24,
+   "label": "Items",
+   "options": "Rental Contract Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sb_totals",
+   "fieldtype": "Section Break",
+   "idx": 25,
+   "label": "Totals"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "total_hire_amount",
+   "fieldtype": "Currency",
+   "idx": 26,
+   "label": "Total Hire Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "total_billed",
+   "fieldtype": "Currency",
+   "idx": 27,
+   "label": "Total Billed",
+   "no_copy": 1,
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_tot",
+   "fieldtype": "Column Break",
+   "idx": 28
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "damage_charges_total",
+   "fieldtype": "Currency",
+   "idx": 29,
+   "label": "Damage Charges Total",
+   "no_copy": 1,
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "billed_upto",
+   "fieldtype": "Datetime",
+   "idx": 30,
+   "label": "Billed Upto",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_dep",
+   "fieldtype": "Section Break",
+   "idx": 31,
+   "label": "Deposit"
+  },
+  {
+   "fieldname": "deposit_amount",
+   "fieldtype": "Currency",
+   "idx": 32,
+   "label": "Deposit Amount",
+   "options": "currency"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Not Required",
+   "fieldname": "deposit_status",
+   "fieldtype": "Select",
+   "idx": 33,
+   "label": "Deposit Status",
+   "no_copy": 1,
+   "options": "Not Required\nPending\nReceived\nRefunded",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_dep",
+   "fieldtype": "Column Break",
+   "idx": 34
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "deposit_payment_entry",
+   "fieldtype": "Link",
+   "idx": 35,
+   "label": "Deposit Payment Entry",
+   "no_copy": 1,
+   "options": "Payment Entry",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_terms",
+   "fieldtype": "Section Break",
+   "idx": 36,
+   "label": "Terms"
+  },
+  {
+   "fieldname": "tc_name",
+   "fieldtype": "Link",
+   "idx": 37,
+   "label": "Terms Template",
+   "options": "Terms and Conditions"
+  },
+  {
+   "fieldname": "terms",
+   "fieldtype": "Text Editor",
+   "idx": 38,
+   "label": "Terms"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_meta",
+   "fieldtype": "Section Break",
+   "idx": 39,
+   "label": "More"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "overdue_flagged_on",
+   "fieldtype": "Datetime",
+   "idx": 40,
+   "label": "Overdue Flagged On",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "idx": 41,
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Rental Contract",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Contract",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Hire Desk",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Yard",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Workshop",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Accounts",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "customer,customer_name,status",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "customer_name",
+ "track_changes": 1
+}

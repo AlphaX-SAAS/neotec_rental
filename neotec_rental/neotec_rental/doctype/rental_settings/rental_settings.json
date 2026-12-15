@@ -1,0 +1,269 @@
+{
+ "actions": [],
+ "creation": "2026-12-15 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sb_general",
+  "default_company",
+  "default_rate_card",
+  "default_hire_item",
+  "damage_charge_item",
+  "cb_general",
+  "days_per_week",
+  "days_per_month",
+  "turnaround_hours",
+  "sb_part",
+  "part_day_rule",
+  "half_day_threshold_hours",
+  "cb_part",
+  "grace_minutes",
+  "sb_ops",
+  "post_stock_movements",
+  "on_hire_warehouse",
+  "cb_ops",
+  "auto_service_on_damage",
+  "notify_overdue",
+  "sb_billing",
+  "auto_periodic_invoicing",
+  "auto_submit_invoices",
+  "cb_billing",
+  "snapshot_days_back"
+ ],
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "fieldtype": "Section Break",
+   "idx": 1,
+   "label": "General"
+  },
+  {
+   "fieldname": "default_company",
+   "fieldtype": "Link",
+   "idx": 2,
+   "label": "Default Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "default_rate_card",
+   "fieldtype": "Link",
+   "idx": 3,
+   "label": "Default Rate Card",
+   "options": "Rental Rate Card"
+  },
+  {
+   "description": "Non-stock service item used on invoices when the rate card line does not set one",
+   "fieldname": "default_hire_item",
+   "fieldtype": "Link",
+   "idx": 4,
+   "label": "Default Hire Charge Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "damage_charge_item",
+   "fieldtype": "Link",
+   "idx": 5,
+   "label": "Damage Charge Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "cb_general",
+   "fieldtype": "Column Break",
+   "idx": 6
+  },
+  {
+   "default": "7",
+   "fieldname": "days_per_week",
+   "fieldtype": "Int",
+   "idx": 7,
+   "label": "Days Per Week"
+  },
+  {
+   "default": "28",
+   "description": "Day count that triggers the monthly tier (28 = four weeks)",
+   "fieldname": "days_per_month",
+   "fieldtype": "Int",
+   "idx": 8,
+   "label": "Days Per Month"
+  },
+  {
+   "default": "0",
+   "description": "Inspection buffer added after every hire before the unit can go out again",
+   "fieldname": "turnaround_hours",
+   "fieldtype": "Float",
+   "idx": 9,
+   "label": "Turnaround Buffer (Hours)"
+  },
+  {
+   "fieldname": "sb_part",
+   "fieldtype": "Section Break",
+   "idx": 10,
+   "label": "Part-day and Grace"
+  },
+  {
+   "default": "Full Day",
+   "fieldname": "part_day_rule",
+   "fieldtype": "Select",
+   "idx": 11,
+   "label": "Part Day Rule",
+   "options": "Full Day\nHalf Day\nHourly Pro-rata"
+  },
+  {
+   "default": "4",
+   "depends_on": "eval:doc.part_day_rule=='Half Day'",
+   "fieldname": "half_day_threshold_hours",
+   "fieldtype": "Float",
+   "idx": 12,
+   "label": "Half Day Threshold Hours"
+  },
+  {
+   "fieldname": "cb_part",
+   "fieldtype": "Column Break",
+   "idx": 13
+  },
+  {
+   "default": "60",
+   "description": "A part-day shorter than this is not charged",
+   "fieldname": "grace_minutes",
+   "fieldtype": "Int",
+   "idx": 14,
+   "label": "Grace Minutes"
+  },
+  {
+   "fieldname": "sb_ops",
+   "fieldtype": "Section Break",
+   "idx": 15,
+   "label": "Operations"
+  },
+  {
+   "default": "0",
+   "fieldname": "post_stock_movements",
+   "fieldtype": "Check",
+   "idx": 16,
+   "label": "Post Stock Transfers for Serialized Units"
+  },
+  {
+   "depends_on": "post_stock_movements",
+   "fieldname": "on_hire_warehouse",
+   "fieldtype": "Link",
+   "idx": 17,
+   "label": "On Hire Warehouse",
+   "mandatory_depends_on": "post_stock_movements",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "cb_ops",
+   "fieldtype": "Column Break",
+   "idx": 18
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_service_on_damage",
+   "fieldtype": "Check",
+   "idx": 19,
+   "label": "Raise Service Order on Damaged Return"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_overdue",
+   "fieldtype": "Check",
+   "idx": 20,
+   "label": "Assign Overdue Contracts to Owner"
+  },
+  {
+   "fieldname": "sb_billing",
+   "fieldtype": "Section Break",
+   "idx": 21,
+   "label": "Periodic Billing"
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_periodic_invoicing",
+   "fieldtype": "Check",
+   "idx": 22,
+   "label": "Auto Periodic Invoicing"
+  },
+  {
+   "default": "0",
+   "depends_on": "auto_periodic_invoicing",
+   "fieldname": "auto_submit_invoices",
+   "fieldtype": "Check",
+   "idx": 23,
+   "label": "Auto Submit Invoices"
+  },
+  {
+   "fieldname": "cb_billing",
+   "fieldtype": "Column Break",
+   "idx": 24
+  },
+  {
+   "default": "3",
+   "fieldname": "snapshot_days_back",
+   "fieldtype": "Int",
+   "idx": 25,
+   "label": "Utilization Snapshot Rebuild Window (Days)"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Rental Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Hire Desk",
+   "share": 1,
+   "write": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Accounts",
+   "share": 1,
+   "write": 0
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,23 @@
+{
+ "aggregate_function_based_on": "",
+ "color": "#dc2626",
+ "creation": "2026-12-15 08:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Rental Contract",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Rental Contract\", \"status\", \"=\", \"Overdue\"], [\"Rental Contract\", \"docstatus\", \"=\", 1]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Overdue Contracts",
+ "modified": "2026-12-15 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Neotec Rental",
+ "name": "Overdue Contracts",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}
